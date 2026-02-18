@@ -1,24 +1,21 @@
 const Question1 = {
-  question: `Identify and fix the syntax errors:
+  question: `Fix the syntax errors in the following C program so that it prints:
+
+Sum is: 15
+
+----------------------------------------
 
 #include <stdio.h>
 
 int main()
 {
-    int n = 5;
-    if n > 0 {
-        printf("Positive number\\n")
-    else
-        printf("Negative number\\n")
-    return 0;
-}`,
-  // Use key-pattern checking
-  patterns: [
-    "if(n>0){",          // check that parentheses added
-    "printf(\"Positive number\\n\")",
-    "printf(\"Negative number\\n\")",
-    "else",
-  ],
+    int a = 5, b = 10
+    int sum = a + b;
+
+    printf("Sum is: %d\\n", sum)
+
+    return 0
+}`
 };
 
 export default Question1;

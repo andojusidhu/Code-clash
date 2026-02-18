@@ -1,18 +1,21 @@
-import React from "react";
-
 const Question2 = {
-  question: `Write a C program to print the following number pyramid pattern for n = 5:
+  question: `Write a program to print the following Diamond Number Pattern for n = 5:
 
-    1
-   2 3
-  4 5 6
- 7 8 9 10
-11 12 13 14 15
+1
+1 2
+1 2 3
+1 2 3 4
+1 2 3 4 5
+1 2 3 4
+1 2 3
+1 2
+1
 
 Instructions:
 - Use nested loops.
-- Numbers should increment sequentially from 1.
-- Align the numbers to form a proper pyramid.`
+- Do NOT hardcode numbers.
+- Program should work for any n.
+- Allowed Languages: C / Java / Python`
 };
 
 export default Question2;
